@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
+import { blogPosts } from "@/lib/blog";
 
 export const dynamic = "force-static";
 
@@ -35,11 +36,24 @@ const ROUTES: { path: string; priority: number; image: string }[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return ROUTES.map((route) => ({
+  const pages: MetadataRoute.Sitemap = ROUTES.map((route) => ({
     url: `${SITE_URL}${route.path}`,
     lastModified: UPDATED,
     changeFrequency: "monthly",
     priority: route.priority,
     images: [`${SITE_URL}${route.image}`],
   }));
+  // Journal: listed only once a post exists (an empty /blog/ is noindex). Each post's own date is its lastmod.
+  if (!blogPosts.length) return pages;
+  return [
+    ...pages,
+    { url: `${SITE_URL}/blog/`, lastModified: new Date(blogPosts[0].datePublished), changeFrequency: "weekly", priority: 0.6 },
+    ...blogPosts.map((post) => ({
+      url: `${SITE_URL}/blog/${post.slug}/`,
+      lastModified: new Date(post.datePublished),
+      changeFrequency: "yearly" as const,
+      priority: 0.5,
+      images: [`${SITE_URL}${post.image}`],
+    })),
+  ];
 }
