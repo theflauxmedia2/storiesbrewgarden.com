@@ -49,3 +49,6 @@ export const MAPS_URL =
 // Open 12:00 noon to 01:00 (next day), every day.
 export const HOURS_DISPLAY = "12:00 pm to 1:00 am";
 export const HOURS_NOTE = "Open every day";
+
+// GA4 property (theflauxmedia2@gmail.com). Empty = no analytics tags are rendered at all.
+export const GA_MEASUREMENT_ID = "";

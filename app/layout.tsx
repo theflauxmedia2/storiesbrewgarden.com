@@ -9,7 +9,8 @@ import { Cursor } from "@/components/cursor";
 import { JsonLd } from "@/components/json-ld";
 import { FloatingMenuMount } from "@/components/floating-menu-mount";
 import { NAV } from "@/lib/nav";
-import { SITE_URL } from "@/lib/site";
+import { GA_MEASUREMENT_ID, SITE_URL } from "@/lib/site";
+import Script from "next/script";
 import "./styles.css";
 
 const TITLE =
@@ -96,6 +97,16 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </SmoothScroll>
         <Cursor />
         <JsonLd />
+        {GA_MEASUREMENT_ID && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />
+            <Script id="google-tag" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_MEASUREMENT_ID}');`}
+            </Script>
+            {/* GA4 events for call / WhatsApp / directions / booking taps (public/track-clicks.js). */}
+            <Script src="/track-clicks.js" strategy="afterInteractive" />
+          </>
+        )}
       </body>
     </html>
   );
