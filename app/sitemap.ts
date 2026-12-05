@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: route.priority,
     images: [`${SITE_URL}${route.image}`],
   }));
-  // Journal: listed only once a post exists (an empty /blog/ is noindex). Each post's own date is its lastmod.
+  // Blog: listed only once a post exists (an empty /blog/ is noindex). Each post's own date is its lastmod.
   if (!blogPosts.length) return pages;
   return [
     ...pages,

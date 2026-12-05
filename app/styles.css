@@ -652,12 +652,28 @@ html{scrollbar-color:var(--crimson) rgba(142,25,28,.12);scrollbar-width:thin}
   .reveal{opacity:1;transform:none;transition:none}
 }
 
-/* Journal (content/blog/*.json). Reading width for long text; reuses .eyebrow/.pull/.btn. */
-.journal-list{list-style:none;padding:0;margin:0;display:grid;gap:clamp(32px,5vw,48px);max-width:68ch}
-.journal-list .pull a{color:inherit;text-decoration:none}
-.journal-list .pull a:hover{text-decoration:underline;text-underline-offset:4px}
+/* Blog (content/blog/*.json). Reuses .shot/.eyebrow/.pull/.btn; body text kept to a ~68-character reading column. */
+.journal-list{list-style:none;padding:0;margin:0;display:grid;gap:clamp(40px,5vw,56px) clamp(28px,3vw,40px);grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.journal-card{display:block;color:inherit;text-decoration:none}
+.journal-card .shot{margin-bottom:18px}
+.journal-card .pull{font-size:clamp(23px,2.4vw,30px)}
+.journal-card:hover .pull{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.journal-card p:last-child{color:var(--stone)}
+.journal-hero{padding-bottom:clamp(28px,4vw,44px)}
+.journal-hero .eyebrow a{color:inherit;text-decoration:none}
+.journal-hero .eyebrow a:hover{text-decoration:underline;text-underline-offset:3px}
+.journal-title{font-size:clamp(2.3rem,5.2vw,4.4rem);line-height:1.02;max-width:20ch;margin-bottom:22px}
+.journal-photo{border-radius:14px}
+.journal-photo span{font-size:.78rem}
+.journal-hero ~ section{padding-top:clamp(44px,6vw,72px)}
 .journal-post{max-width:68ch}
-.journal-post > * + *{margin-top:clamp(20px,3vw,28px)}
-.journal-post p + p,.journal-post h2 + p{margin-top:14px}
-.journal-post ul{padding-left:1.2em;margin-top:14px;display:grid;gap:8px}
-.journal-post img{width:100%;height:auto;display:block}
+.journal-post h2{font-size:clamp(1.6rem,2.8vw,2.1rem);margin-top:clamp(36px,5vw,52px)}
+.journal-post > div:first-child h2{margin-top:0}
+.journal-post p{line-height:1.7}
+.journal-post h2 + p{margin-top:16px}
+.journal-post p + p{margin-top:14px}
+.journal-post ul{list-style:disc;padding-left:1.25em;margin-top:16px;display:grid;gap:8px}
+.journal-post li::marker{color:var(--crimson)}
+.journal-post .btn-row{margin-top:clamp(40px,5vw,56px)}
+.journal-more{margin-top:48px;padding-top:28px;border-top:1px solid var(--rule)}
+.journal-more ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}

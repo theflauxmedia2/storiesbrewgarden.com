@@ -77,3 +77,10 @@ export const blogPosts: BlogPost[] = (existsSync(DIR) ? readdirSync(DIR) : [])
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
 }
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// "2026-12-05" → "5 December 2026". Parsed by hand: toLocaleDateString and new Date() differ between Node and browsers / time zones.
+export function formatDate(iso: string) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+}

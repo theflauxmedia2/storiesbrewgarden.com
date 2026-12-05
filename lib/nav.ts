@@ -16,6 +16,6 @@ export const NAV: NavItem[] = [
     short: "Events",
   },
   { href: "/gallery", label: "Gallery" },
-  ...(process.env.NEXT_PUBLIC_HAS_JOURNAL ? [{ href: "/blog", label: "Journal" }] : []),
+  ...(process.env.NEXT_PUBLIC_HAS_JOURNAL ? [{ href: "/blog", label: "Blog" }] : []),
   { href: "/contact", label: "Contact Us", short: "Contact" },
 ];
