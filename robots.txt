@@ -1,0 +1,22 @@
+User-Agent: *
+User-Agent: Googlebot
+User-Agent: Googlebot-Image
+User-Agent: Googlebot-Video
+User-Agent: Google-Extended
+User-Agent: Bingbot
+User-Agent: DuckDuckBot
+User-Agent: Applebot
+User-Agent: Slurp
+User-Agent: Yandex
+User-Agent: Baiduspider
+User-Agent: facebookexternalhit
+User-Agent: Twitterbot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: PerplexityBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+Allow: /
+
+Host: https://storiesbrewgarden.com
+Sitemap: https://storiesbrewgarden.com/sitemap.xml
