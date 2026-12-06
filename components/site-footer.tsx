@@ -109,6 +109,9 @@ export function SiteFooter() {
                 <Link href="/gallery">Gallery</Link>
               </li>
               <li>
+                <Link href="/blog/">Blog</Link>
+              </li>
+              <li>
                 <Link href="/our-story">Our Story</Link>
               </li>
             </ul>
