@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/3wx9g1itvfg42.js","/_next/static/chunks/1-juarp_lz09l.js"],""]
+3:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+:HL["/photos/rooftop-dining-wide.webp","image",{"fetchPriority":"high"}]
+7:X
+21:X
+21:C
+0:{"buildId":"ydFBJ78odUaV_S1ceFg0-","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":[["$","article",null,{"children":[["$","header",null,{"className":"hero journal-hero","children":["$","div",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow rise","children":["$","$L2",null,{"href":"/blog/","children":"← Stories Brew Garden Blog"}]}],["$","h1",null,{"className":"journal-title rise","children":"Welcome to the Stories Brew Garden blog"}],["$","p",null,{"className":"eyebrow rise","children":["$","time",null,{"dateTime":"2026-12-05","children":"5 December 2026"}]}]]}]}],["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"shot wide journal-photo","children":[["$","img",null,{"src":"/photos/rooftop-dining-wide.webp","alt":"Covered dining terrace with wooden tables and lanterns at night","width":1600,"height":900,"decoding":"async","fetchPriority":"high"}],["$","span",null,{"children":"Welcome to our blog"}]]}]}],["$","section",null,{"children":["$","div",null,{"className":"wrap journal-post","children":[[["$","div","What you will find on the Stories Brew Garden blog",{"children":[["$","h2",null,{"children":"What you will find on the Stories Brew Garden blog"}],[["$","p","Short reads on new dishes and drinks, upcoming events and what is happening at our venue.",{"children":"Short reads on new dishes and drinks, upcoming events and what is happening at our venue."}],["$","p","Every post is based on details our team has confirmed.",{"children":"Every post is based on details our team has confirmed."}]],"$undefined"]}],["$","div","Plan your visit",{"children":[["$","h2",null,{"children":"Plan your visit"}],[["$","p","For timings, menus and bookings, see the other pages of this website. New posts appear on this page as they are published.",{"children":"For timings, menus and bookings, see the other pages of this website. New posts appear on this page as they are published."}]],"$undefined"]}]],["$","p",null,{"className":"btn-row","children":[["$","a",null,{"className":"btn","href":"https://widget.reservego.co/reserveOutlets/6a9a472424277ab9c807c609?source=9","target":"_blank","rel":"noopener","children":"Book a Table"}],["$","$L2",null,{"className":"btn line","href":"/blog/","children":"All blog posts"}]]}],false]}]}]]}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BlogPosting\",\"headline\":\"Welcome to the Stories Brew Garden blog\",\"description\":\"The Stories Brew Garden blog: news from our team, new dishes and drinks, events and tips for planning your next visit, all in one place.\",\"datePublished\":\"2026-12-05\",\"image\":\"https://storiesbrewgarden.com/photos/rooftop-dining-wide.webp\",\"mainEntityOfPage\":\"https://storiesbrewgarden.com/blog/welcome-to-the-stories-brew-garden-blog/\",\"publisher\":{\"@id\":\"https://storiesbrewgarden.com/#business\"},\"keywords\":\"stories brew garden blog\"}"}}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#EDE9D0"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Welcome to the Stories Brew Garden blog | Stories Brew Garden"}],["$","meta","1",{"name":"description","content":"The Stories Brew Garden blog: news from our team, new dishes and drinks, events and tips for planning your next visit, all in one place."}],["$","meta","2",{"name":"application-name","content":"Stories Brew Garden"}],["$","meta","3",{"name":"author","content":"Stories Brew Garden"}],["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"stories brew garden blog"}],["$","meta","6",{"name":"creator","content":"Stories Brew Garden"}],["$","meta","7",{"name":"publisher","content":"Stories Brew Garden"}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]}]}]}],"$L1d"]}],"isPartial":"$@1e","staleTime":"$7","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$7","varyParams":"$21"},{"rsc":"$L22","isPartial":"$@23","staleTime":"$7","varyParams":"$21"}],"isUpgradeableISRFallback":false,"a":"$@24","rootVaryParams":null,"needsRuntimeRequest":"$@25"}
+26:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+27:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+28:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+5:null
+a:["$","meta","8",{"name":"robots","content":"index, follow"}]
+b:["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+c:["$","meta","10",{"name":"category","content":"restaurant"}]
+d:["$","link","11",{"rel":"canonical","href":"https://storiesbrewgarden.com/blog/welcome-to-the-stories-brew-garden-blog/"}]
+e:["$","meta","12",{"property":"og:title","content":"Welcome to the Stories Brew Garden blog"}]
+f:["$","meta","13",{"property":"og:description","content":"The Stories Brew Garden blog: news from our team, new dishes and drinks, events and tips for planning your next visit, all in one place."}]
+10:["$","meta","14",{"property":"og:url","content":"https://storiesbrewgarden.com/blog/welcome-to-the-stories-brew-garden-blog/"}]
+11:["$","meta","15",{"property":"og:image","content":"https://storiesbrewgarden.com/photos/rooftop-dining-wide.webp"}]
+12:["$","meta","16",{"property":"og:image:alt","content":"Covered dining terrace with wooden tables and lanterns at night"}]
+13:["$","meta","17",{"property":"og:type","content":"article"}]
+14:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
+15:["$","meta","19",{"name":"twitter:title","content":"Stories Brew Garden | Rooftop Restaurant & Bar in Yelahanka, Bengaluru"}]
+16:["$","meta","20",{"name":"twitter:description","content":"Rooftop restaurant, bar and brew garden in Yelahanka, North Bengaluru, with craft beer, multicuisine food, cocktails, open-air dining, a kids' play area and pet-friendly seating."}]
+17:["$","meta","21",{"name":"twitter:image","content":"https://storiesbrewgarden.com/photos/rooftop-dining-wide.webp"}]
+18:["$","meta","22",{"name":"twitter:image:alt","content":"Covered dining terrace with wooden tables and lanterns at night"}]
+19:["$","link","23",{"rel":"icon","href":"/favicon.ico?favicon.3rbvmci-xyng_.ico","sizes":"48x48","type":"image/x-icon"}]
+1a:["$","link","24",{"rel":"icon","href":"/icon.png?icon.24mk0nmo4u52o.png","sizes":"512x512","type":"image/png"}]
+1b:["$","link","25",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.34vbbjpch5_0l.png","sizes":"180x180","type":"image/png"}]
+1c:["$","$L26","26",{}]
+1d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1f:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+22:["$","$1","c",{"children":[null,["$","$L27",null,{"parallelRouterKey":"children","template":["$","$L28",null,{}]}]]}]
+25:true
+7:300
+7:C
+24:0
+1e:"$undefined"
+20:"$undefined"
+23:"$undefined"
+6:"$undefined"

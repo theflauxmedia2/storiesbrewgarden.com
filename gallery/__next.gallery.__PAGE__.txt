@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+7:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+6:X
+1f:X
+1f:C
+0:{"buildId":"ydFBJ78odUaV_S1ceFg0-","data":[{"rsc":["$","$1","c",{"children":[["$","main",null,{"id":"main","children":[["$","div",null,{"className":"hero","children":[["$","div",null,{"className":"sun","aria-hidden":"true"}],["$","div",null,{"className":"wrap","children":[["$","h1",null,{"className":"eyebrow rise","children":"Gallery: Stories Brew Garden, Yelahanka"}],["$","p",null,{"className":"display rise","children":["A Glimpse",["$","br",null,{}],"of Stories"]}],["$","p",null,{"className":"lede rise","children":"Get a glimpse of the experience before you arrive."}]]}]]}],["$","section",null,{"children":["$","div",null,{"className":"wrap","children":[["$","div",null,{"style":{"marginBottom":"8px"},"children":["$","span",null,{"className":"tbc","children":"An interim set. The full gallery follows once the space is shot."}]}],["$","div",null,{"className":"gal","children":[["$","div","Rooftop",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/rooftop-city-view.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"Rooftop seating at Stories Brew Garden, Yelahanka, with the North Bengaluru skyline behind"}],["$","span",null,{"children":"Rooftop"}]]}],["$","div","Date Nights",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/rooftop-dusk-sky.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"A rooftop table for a date night against a dusk sky"}],["$","span",null,{"children":"Date Nights"}]]}],["$","div","Food",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/rooftop-dining-wide.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"Rooftop dining tables at Stories Brew Garden"}],["$","span",null,{"children":"Food"}]]}],["$","div","Crafted Beers",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/bar-counter.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"The craft beer bar counter with seating"}],["$","span",null,{"children":"Crafted Beers"}]]}],["$","div","Drinks",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/bar-interior.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"The cocktail bar area with pendant lighting"}],["$","span",null,{"children":"Drinks"}]]}],["$","div","Ambience",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/ambience-lights.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"Woven pendant lights over a mural in the restaurant"}],["$","span",null,{"children":"Ambience"}]]}],["$","div","Events",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/private-dining.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"The private dining room, used for parties and corporate dinners"}],["$","span",null,{"children":"Events"}]]}],["$","div","Celebrations",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/kids-play.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"The kids' play area with a ball pit and jungle mural"}],["$","span",null,{"children":"Celebrations"}]]}],["$","div","Guest Moments",{"className":"shot sq","children":[["$","img",null,{"src":"/photos/rooftop-terrace-dusk.webp","width":680,"height":453,"loading":"lazy","decoding":"async","alt":"High tables on the rooftop terrace at dusk"}],["$","span",null,{"children":"Guest Moments"}]]}]]}],["$","div",null,{"className":"btn-row","children":["$","a",null,{"className":"btn","href":"https://widget.reservego.co/reserveOutlets/6a9a472424277ab9c807c609?source=9","target":"_blank","rel":"noopener","children":"Book a Table"}]}]]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":"$@5","staleTime":"$6","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L7",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#EDE9D0"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$L8",null,{"children":["$","$3",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gallery: Rooftop, Food & Craft Beer | Stories Brew Garden Yelahanka"}],["$","meta","1",{"name":"description","content":"Photos of the rooftop, the food, the crafted beers, the ambience, the kids' play area and the private dining space at Stories Brew Garden, Yelahanka."}],["$","meta","2",{"name":"application-name","content":"Stories Brew Garden"}],["$","meta","3",{"name":"author","content":"Stories Brew Garden"}],"$L9","$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"]}]}]}],"$L1b"]}],"isPartial":"$@1c","staleTime":"$6","varyParams":null},{"rsc":"$L1d","isPartial":"$@1e","staleTime":"$6","varyParams":"$1f"}],"isUpgradeableISRFallback":false,"a":"$@20","rootVaryParams":null,"needsRuntimeRequest":"$@21"}
+22:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+23:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+24:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+4:null
+9:["$","link","4",{"rel":"manifest","href":"/manifest.webmanifest"}]
+a:["$","meta","5",{"name":"keywords","content":"Stories Brew Garden,Stories Brew Garden Yelahanka,restaurants in Yelahanka,rooftop restaurant in Yelahanka,rooftop bar in Yelahanka,brew garden in Yelahanka,craft beer in Yelahanka,family restaurant in Yelahanka,party venue in Yelahanka,corporate party venue in Yelahanka,restaurants in North Bengaluru,rooftop restaurants in North Bangalore"}]
+b:["$","meta","6",{"name":"creator","content":"Stories Brew Garden"}]
+c:["$","meta","7",{"name":"publisher","content":"Stories Brew Garden"}]
+d:["$","meta","8",{"name":"robots","content":"index, follow"}]
+e:["$","meta","9",{"name":"googlebot","content":"index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"}]
+f:["$","meta","10",{"name":"category","content":"restaurant"}]
+10:["$","link","11",{"rel":"canonical","href":"https://storiesbrewgarden.com/gallery/"}]
+11:["$","meta","12",{"property":"og:title","content":"Gallery: Rooftop, Food & Craft Beer | Stories Brew Garden Yelahanka"}]
+12:["$","meta","13",{"property":"og:description","content":"Photos of the rooftop, the food, the crafted beers, the ambience, the kids' play area and the private dining space at Stories Brew Garden, Yelahanka."}]
+13:["$","meta","14",{"property":"og:url","content":"https://storiesbrewgarden.com/gallery/"}]
+14:["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}]
+15:["$","meta","16",{"name":"twitter:title","content":"Stories Brew Garden | Rooftop Restaurant & Bar in Yelahanka, Bengaluru"}]
+16:["$","meta","17",{"name":"twitter:description","content":"Rooftop restaurant, bar and brew garden in Yelahanka, North Bengaluru, with craft beer, multicuisine food, cocktails, open-air dining, a kids' play area and pet-friendly seating."}]
+17:["$","link","18",{"rel":"icon","href":"/favicon.ico?favicon.3rbvmci-xyng_.ico","sizes":"48x48","type":"image/x-icon"}]
+18:["$","link","19",{"rel":"icon","href":"/icon.png?icon.24mk0nmo4u52o.png","sizes":"512x512","type":"image/png"}]
+19:["$","link","20",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.34vbbjpch5_0l.png","sizes":"180x180","type":"image/png"}]
+1a:["$","$L22","21",{}]
+1b:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1d:["$","$1","c",{"children":[null,["$","$L23",null,{"parallelRouterKey":"children","template":["$","$L24",null,{}]}]]}]
+21:true
+6:300
+6:C
+20:0
+1c:"$undefined"
+1e:"$undefined"
+5:"$undefined"
