@@ -83,7 +83,7 @@ export default async function PostPage({ params }: Props) {
           </div>
         </section>
       </article>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
     </main>
   );
 }
