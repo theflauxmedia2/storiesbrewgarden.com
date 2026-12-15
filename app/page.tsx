@@ -3,7 +3,7 @@ import Link from "next/link";
 import { HoursStrip } from "@/components/hours-strip";
 import { PourList } from "@/components/pour-list";
 import { Faq, type FaqItem } from "@/components/faq";
-import { RESERVEGO_URL } from "@/lib/site";
+import { MENU_URL, RESERVEGO_URL } from "@/lib/site";
 
 const TITLE =
   "Stories Brew Garden | Rooftop Restaurant & Bar in Yelahanka, Bengaluru";
@@ -71,9 +71,9 @@ export default function HomePage() {
               >
                 Book a Table
               </a>
-              <Link className="btn line" href="/food-and-drinks">
+              <a className="btn line" href={MENU_URL} target="_blank" rel="noopener">
                 Explore the Menu
-              </Link>
+              </a>
             </div>
           </div>
           <div className="hero-media">
@@ -299,9 +299,9 @@ export default function HomePage() {
                 Signature Cocktails, spirits, mocktails and refreshing beverages.
               </p>
               <div className="btn-row">
-                <Link className="btn line" href="/food-and-drinks">
+                <a className="btn line" href={MENU_URL} target="_blank" rel="noopener">
                   View the Menu
-                </Link>
+                </a>
               </div>
             </div>
             <div className="shot sq">
@@ -393,9 +393,9 @@ export default function HomePage() {
             <a className="btn" href={RESERVEGO_URL} target="_blank" rel="noopener">
               Book a Table
             </a>
-            <Link className="btn line" href="/food-and-drinks">
+            <a className="btn line" href={MENU_URL} target="_blank" rel="noopener">
               Explore the Menu
-            </Link>
+            </a>
           </div>
         </div>
       </section>

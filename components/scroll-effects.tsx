@@ -57,9 +57,11 @@ export function ScrollEffects() {
       if (!href || !href.includes("#")) return;
 
       const url = new URL(anchor.href, window.location.href);
-      if (url.pathname !== window.location.pathname || !url.hash) return;
+      // WHY origin too: an external link like the Digitory menu ("/#/menu") shares the home pathname.
+      if (url.origin !== window.location.origin || url.pathname !== window.location.pathname || !url.hash) return;
 
-      const target = document.querySelector<HTMLElement>(url.hash);
+      // getElementById: a hash like "#/menu" is not a valid CSS selector and would throw.
+      const target = document.getElementById(decodeURIComponent(url.hash.slice(1)));
       if (!target) return;
 
       event.preventDefault();
@@ -75,7 +77,7 @@ export function ScrollEffects() {
   // Landing straight on a hash (e.g. /contact#hours) — clear the header
   useEffect(() => {
     if (!window.location.hash) return;
-    const target = document.querySelector<HTMLElement>(window.location.hash);
+    const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
     if (!target) return;
 
     const id = requestAnimationFrame(() => {
