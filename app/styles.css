@@ -394,8 +394,7 @@ main section{padding:clamp(60px,8.5vw,108px) 0}
 @media(min-width:900px){.two.wide-left{grid-template-columns:1.3fr .7fr}}
 
 /* ── photo slot ─────────────────────────────────────────────────
-   A framed image. Interim shots supplied by the client — no food
-   photography yet, so bar / rooftop / interior shots stand in. */
+   A framed image (object-fit: cover crops to the slot's ratio). */
 .shot{
   position:relative;border-radius:10px;overflow:hidden;
   background:linear-gradient(168deg,#E4DFC6,#D2CCAF);

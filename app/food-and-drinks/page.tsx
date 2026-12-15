@@ -93,24 +93,44 @@ export default function FoodAndDrinksPage() {
           </div>
           {/* TODO: full food menu as HTML (crawlable, never a PDF or image). Doc calls for "View Food Menu" + "View Drinks Menu" buttons here. */}
           <div className="gal" style={{ marginTop: "38px" }}>
-            <div className="shot wide">
+            <div className="shot tall">
               <img
-                src="/photos/rooftop-dining-wide.webp"
-                width={680}
-                height={453}
+                src="/photos/food-spread.webp"
+                width={1280}
+                height={1600}
                 loading="lazy"
                 decoding="async"
-                alt="Rooftop dining tables at Stories Brew Garden, a multicuisine restaurant in Yelahanka"
+                alt="A spread of small plates and biryani at Stories Brew Garden, a multicuisine restaurant in Yelahanka"
               />
             </div>
-            <div className="shot wide">
+            <div className="shot tall">
               <img
-                src="/photos/ambience-lights.webp"
-                width={680}
-                height={453}
+                src="/photos/food-malabari-biryani.webp"
+                width={1280}
+                height={1600}
                 loading="lazy"
                 decoding="async"
-                alt="Woven pendant lights over a mural in the dining area at Stories Brew Garden"
+                alt="Potli-style Malabari chicken biryani served on a leaf"
+              />
+            </div>
+            <div className="shot tall">
+              <img
+                src="/photos/food-dim-sum.webp"
+                width={1280}
+                height={1600}
+                loading="lazy"
+                decoding="async"
+                alt="Dim sum in bamboo baskets with dipping sauces"
+              />
+            </div>
+            <div className="shot tall">
+              <img
+                src="/photos/food-avocado-pani-puri.webp"
+                width={1280}
+                height={1600}
+                loading="lazy"
+                decoding="async"
+                alt="Avocado pani puri served in shot glasses"
               />
             </div>
           </div>
