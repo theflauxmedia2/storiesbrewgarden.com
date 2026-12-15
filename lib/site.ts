@@ -50,5 +50,12 @@ export const MAPS_URL =
 export const HOURS_DISPLAY = "12:00 pm to 1:00 am";
 export const HOURS_NOTE = "Open every day";
 
+// Digital menu (Digitory). Link given by the client 2026-12-15, used as supplied.
+export const MENU_URL =
+  "https://rms-diner.digitory.com/?store=833&table=A10&digital_menu=1#/menu";
+
+// Google Tag Manager containers from the Meta Ads agency (12 Dec 2026). Empty list = no GTM at all.
+export const GTM_IDS = ["GTM-KJ64PMNM", "GTM-W3S5BX94"];
+
 // GA4 property (theflauxmedia2@gmail.com). Empty = no analytics tags are rendered at all.
 export const GA_MEASUREMENT_ID = "";

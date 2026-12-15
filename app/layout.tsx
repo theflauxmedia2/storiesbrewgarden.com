@@ -9,7 +9,7 @@ import { Cursor } from "@/components/cursor";
 import { JsonLd } from "@/components/json-ld";
 import { FloatingMenuMount } from "@/components/floating-menu-mount";
 import { NAV } from "@/lib/nav";
-import { GA_MEASUREMENT_ID, SITE_URL } from "@/lib/site";
+import { GA_MEASUREMENT_ID, GTM_IDS, SITE_URL } from "@/lib/site";
 import Script from "next/script";
 import "./styles.css";
 
@@ -83,6 +83,17 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${fraunces.variable} ${montserrat.variable}`}
     >
       <body>
+        {/* Google's standard GTM no-JS fallback, one per container. */}
+        {GTM_IDS.map((id) => (
+          <noscript key={id}>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${id}`}
+              height="0"
+              width="0"
+              style={{ display: "none", visibility: "hidden" }}
+            />
+          </noscript>
+        ))}
         <a className="skip" href="#main">
           Skip to content
         </a>
@@ -97,6 +108,12 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         </SmoothScroll>
         <Cursor />
         <JsonLd />
+        {/* Google's standard GTM loader (the agency's paste skipped the gtm.start push GTM's triggers rely on). */}
+        {GTM_IDS.map((id) => (
+          <Script id={`gtm-${id}`} key={id} strategy="afterInteractive">
+            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${id}');`}
+          </Script>
+        ))}
         {GA_MEASUREMENT_ID && (
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="afterInteractive" />

@@ -16,13 +16,13 @@ Last updated 2026-09-09.
 | 4 | **Kitchen last-order time** | contact facts | Venue hours are set (12:00–01:00 daily); kitchen close time still open |
 | 5 | **Celebration packages** — capacities, package tiers, pricing, minimum spend, notice period | `/events-and-celebrations` | Highest-value, lowest-competition page |
 | 6 | **Approx cost for two** | schema `priceRange` | Currently omitted |
-| 7 | **Real food + beer photography** | `/food-and-drinks`, `/crafted-beers`, home "Find your pour" | Those slots use rooftop / bar stand-ins right now |
-| 8 | **Larger photo files** | all `.shot` slots + gallery | Interim webp are ~680px — a bit soft for full-width use |
+| 7 | ~~Real food photography~~ ✅ 2026-12-15 (gallery + Food & Drinks). **Beer photography** still needed | `/crafted-beers`, home "Find your pour" | Beer slots still use stand-ins |
+| 8 | **Larger photo files** — ✅ new shoot is 1600px (2026-12-15); older interim webp (~680px) still on home / rooftop / events / contact | those `.shot` slots | Swap them for shoot photos when convenient |
 | 9 | **Logo as SVG or .ai** (text outlined) | header, footer, favicon | Current logo is a raster PNG, slightly soft |
 | 10 | **Qaftan font file** (`.woff2` / `.otf`) | display headings | Brand guide font; Fraunces is standing in |
 | 11 | **Social share image** — 1200×630 | `app/layout.tsx` OpenGraph | None set — links preview as plain text |
 | 12 | **Legal** — FSSAI number, liquor licence display, privacy policy, terms, careers | footer | Footer has no legal links yet |
-| 13 | **Analytics** property (GA4 / Plausible / Vercel) | all pages | Not installed |
+| 13 | **Analytics** — ✅ agency's two GTM containers live from 2026-12-15 (GTM-KJ64PMNM, GTM-W3S5BX94); GA4 still off (`GA_MEASUREMENT_ID` empty) | all pages | `track-clicks.js` only runs with GA4 |
 | 14 | **Sister-venue URLs** (Stories Brewery & Kitchen, Bar & Kitchen, Macaw, MOAI, Fernway, Stories Lounge) | `/our-story`, schema `sameAs` | |
 | 15 | **Listing URLs** — Zomato, Swiggy Dineout, EazyDiner, Google Business Profile | footer, schema `sameAs` | |
 | 16 | **Favicon decision** | `app/icon.*` | Client's favicon is the full wordmark — an unreadable blob at 16–32px. Offer to restore the martini-glass mark for small sizes |

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Faq, type FaqItem } from "@/components/faq";
-import { RESERVEGO_URL } from "@/lib/site";
+import { MENU_URL, RESERVEGO_URL } from "@/lib/site";
 
 const TITLE = "Multicuisine Restaurant in Yelahanka | Stories Brew Garden Menu";
 const DESCRIPTION =
@@ -86,12 +86,12 @@ export default function FoodAndDrinksPage() {
             Yelahanka, a long Sunday lunch with the family, a group dinner with
             friends or a late dinner under the open sky.
           </p>
-          <div style={{ marginTop: "26px" }}>
-            <span className="tbc">
-              Full food menu to be added: dishes, descriptions and prices
-            </span>
+          <div className="btn-row">
+            <a className="btn" href={MENU_URL} target="_blank" rel="noopener">
+              View the Menu
+            </a>
           </div>
-          {/* TODO: full food menu as HTML (crawlable, never a PDF or image). Doc calls for "View Food Menu" + "View Drinks Menu" buttons here. */}
+          {/* TODO: full food menu as HTML (crawlable, never a PDF or image). The Digitory link above covers "View the Menu" for now. */}
           <div className="gal" style={{ marginTop: "38px" }}>
             <div className="shot tall">
               <img
