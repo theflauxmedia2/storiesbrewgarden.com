@@ -96,10 +96,10 @@ export default function CraftedBeersPage() {
             above.
           </p>
           <PourGallery />
-          <span className="tbc">
+          <p>
             Seasonal pours rotate and availability may vary. Ask your server
             what is on the board today.
-          </span>
+          </p>
         </div>
       </section>
 

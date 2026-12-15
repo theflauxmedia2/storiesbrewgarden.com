@@ -154,14 +154,8 @@ export default function ContactPage() {
                     </a>
                   </dd>
                 </div>
-                <div>
-                  <dt>Email</dt>
-                  <dd>
-                    <span className="tbc">To be confirmed</span>
-                  </dd>
-                </div>
               </dl>
-              {/* TODO: geo coordinates (5+ dp) for the schema + map pin; kitchen last-order time; WhatsApp; email. */}
+              {/* TODO: geo coordinates (5+ dp) for the schema + map pin; kitchen last-order time; WhatsApp; email (row removed until the client sends one). */}
             </div>
             <div className="shot tall">
               <img
