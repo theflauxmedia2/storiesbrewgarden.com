@@ -9,7 +9,7 @@ export type BlogSection = {
   heading: string;
   paragraphs: string[];
   list?: string[];
-  button?: { label: string; url: string };
+  buttons?: { label: string; url: string }[];
 };
 
 export type BlogPost = {
@@ -65,7 +65,7 @@ function load(file: string): BlogPost {
       heading: fill(s.heading, file),
       paragraphs: s.paragraphs.map((t) => fill(t, file)),
       ...(s.list ? { list: s.list.map((t) => fill(t, file)) } : {}),
-      ...(s.button ? { button: s.button } : {}),
+      ...(s.buttons ? { buttons: s.buttons } : {}),
     })),
   };
 }

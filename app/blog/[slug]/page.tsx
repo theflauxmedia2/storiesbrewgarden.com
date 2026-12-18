@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { BlogButton, Linked } from "@/components/BlogBits";
+import { BlogButtons, Linked } from "@/components/BlogBits";
 import { blogPosts, formatDate, getBlogPost } from "@/lib/blog";
 import { RESERVEGO_URL, SITE_URL } from "@/lib/site";
 
@@ -69,7 +69,7 @@ export default async function PostPage({ params }: Props) {
                 <h2>{s.heading}</h2>
                 {s.paragraphs.map((t) => <p key={t}><Linked text={t} /></p>)}
                 {s.list && <ul>{s.list.map((t) => <li key={t}><Linked text={t} /></li>)}</ul>}
-                <BlogButton button={s.button} />
+                <BlogButtons buttons={s.buttons} />
               </div>
             ))}
             <p className="btn-row">
